@@ -67,3 +67,19 @@ node_modules/
 
 # dataconnect generated files
 .dataconnect
+
+# IDE settings
+.idea/
+.vscode/
+
+# AutoCAD files and backups
+*.bak
+*.dwg
+
+# Firebase service account keys
+*serviceAccount*.json
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
