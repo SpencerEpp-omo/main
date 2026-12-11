@@ -1,0 +1,165 @@
+/* Shared styles for every page */
+
+body {
+    margin: 0;
+    padding: 16px;
+    background-color: #A5DBAF;
+}
+
+p {
+    padding: 0;
+    margin: 0;
+}
+
+h1 {
+    color: black;
+    font-family: 'Copperplate Gothic Bold', serif;
+}
+
+h2 {
+    font-family: 'Copperplate Gothic Bold', serif;
+    padding: 0;
+    margin: 0;
+    font-size: 120%;
+}
+
+a {
+    text-decoration: none;
+}
+a:link {
+    color: green;
+}
+a:visited {
+    color: #008900;
+}
+a:hover {
+    color: hotpink;
+}
+a:active {
+    color: green;
+}
+
+/* Tan dashed boxes */
+.box {
+    background-color: #EFD0A7;
+    border: dashed 0.2em #B29C6A;
+    box-sizing: border-box;
+}
+
+/* Header + nav */
+.header {
+    max-width: 600px;
+    min-height: 130px;
+    margin: 0 auto 20px;
+    padding: 10px 0 6px;
+    text-align: center;
+    box-sizing: content-box;
+}
+.header img {
+    max-width: 100%;
+    height: auto;
+}
+.nav {
+    font-size: 140%;
+}
+.nav a {
+    font-size: 20px;
+}
+
+/* Current page in the nav */
+.nav a[aria-current="page"],
+.nav a[aria-current="page"]:visited {
+    color: black;
+    font-weight: bold;
+    border-bottom: dashed 0.15em #B29C6A;
+    pointer-events: none;
+}
+
+/* Page widths */
+.narrow {
+    max-width: 600px;
+    margin: 0 auto;
+}
+.wide {
+    max-width: 840px;
+    margin: 0 auto;
+}
+
+/* Biography */
+.bio {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px;
+    align-items: flex-start;
+}
+.bio .photo {
+    padding: 10px 10px 5px;
+}
+.bio .photo img {
+    width: 200px;
+    height: 266px;
+    object-fit: cover;
+    display: block;
+}
+.bio .about {
+    flex: 1 1 300px;
+    max-width: 340px;
+    padding: 10px 0 0 10px;
+}
+.bio .about p {
+    padding: 0 10px 10px 5px;
+    font-family: 'Copperplate Gothic Bold', serif;
+}
+
+/* Projects / games / cats cards */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+.card {
+    text-align: center;
+    padding: 10px 20px 16px;
+}
+.card h3 {
+    text-align: left;
+    padding-left: 10px;
+    margin: 6px 0 0;
+}
+.card .note {
+    margin-bottom: 8px;
+}
+.card img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+}
+.card p {
+    text-align: left;
+    margin-bottom: 6px;
+}
+.card .award {
+    font-weight: bold;
+}
+
+/* Resume */
+.resume {
+    min-height: 130px;
+    text-align: center;
+    padding-bottom: 16px;
+}
+.resume h2 {
+    text-align: left;
+    padding: 10px 0 10px 30px;
+    font-family: 'Sylfaen', sans-serif;
+}
+
+/* Footer */
+.footer {
+    max-width: 600px;
+    margin: 0 auto;
+    padding-top: 30px;
+}

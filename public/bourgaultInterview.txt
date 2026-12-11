@@ -1,0 +1,22 @@
+Interview Questions
+
+Wage 
+Location, posting mentioned some drives to st Brieux
+Hours
+Multidisciplinary - Will I be working with a lot of different types of qualified people
+Do You enjoy working at Bourgault
+How big is the software team in saskatoon
+Vacation days / time
+
+Bourgault Intelligent control
+Bic, an I pad app that connects to the machinery/air seeders
+
+tractor integration, 
+
+
+air seeders
+everything behidn the tractor
+Test wall, ecu
+
+writeing software to create tests that verifiys the core system behaves properly
+needs to be done at all ends
